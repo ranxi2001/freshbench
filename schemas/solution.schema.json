@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://freshbench.org/schemas/solution.schema.json",
+  "title": "FreshBench Solution",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "id",
+    "problem_id",
+    "dataset",
+    "answer",
+    "solution",
+    "source",
+    "verified"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "problem_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "dataset": {
+      "type": "string",
+      "const": "FreshBench-GaokaoMath-2026"
+    },
+    "answer": {
+      "type": ["string", "number", "array", "object", "null"]
+    },
+    "answer_status": {
+      "type": "string"
+    },
+    "solution": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source": {
+      "type": "object",
+      "required": ["name", "url"],
+      "additionalProperties": true,
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": "string",
+          "minLength": 1
+        },
+        "release_date": {
+          "type": "string"
+        },
+        "retrieved_at": {
+          "type": "string"
+        }
+      }
+    },
+    "verified": {
+      "type": "boolean"
+    },
+    "verification_status": {
+      "type": "string"
+    },
+    "verified_by": {
+      "type": "string"
+    },
+    "created_at": {
+      "type": "string"
+    }
+  }
+}

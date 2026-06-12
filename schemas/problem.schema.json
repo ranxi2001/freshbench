@@ -1,0 +1,134 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://freshbench.org/schemas/problem.schema.json",
+  "title": "FreshBench Problem",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "id",
+    "dataset",
+    "exam",
+    "year",
+    "subject",
+    "province",
+    "paper_type",
+    "question_number",
+    "question_type",
+    "question",
+    "source",
+    "collected_at"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "dataset": {
+      "type": "string",
+      "const": "FreshBench-GaokaoMath-2026"
+    },
+    "exam": {
+      "type": "string",
+      "minLength": 1
+    },
+    "year": {
+      "type": "integer",
+      "const": 2026
+    },
+    "subject": {
+      "type": "string",
+      "minLength": 1
+    },
+    "province": {
+      "type": "string",
+      "minLength": 1
+    },
+    "paper_type": {
+      "type": "string",
+      "minLength": 1
+    },
+    "question_number": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "question_type": {
+      "type": "string",
+      "enum": [
+        "single_choice",
+        "multiple_choice",
+        "fill_blank",
+        "short_answer",
+        "proof",
+        "calculation",
+        "other"
+      ]
+    },
+    "question": {
+      "type": "string",
+      "minLength": 1
+    },
+    "section": {
+      "type": "string"
+    },
+    "points": {
+      "type": "number",
+      "minimum": 0
+    },
+    "options": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "answer": {
+      "type": ["string", "number", "array", "object", "null"]
+    },
+    "answer_status": {
+      "type": "string"
+    },
+    "grading_type": {
+      "type": "string",
+      "enum": ["exact_match", "manual_or_judge", "programmatic", "other"]
+    },
+    "verification_status": {
+      "type": "string"
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "source": {
+      "type": "object",
+      "required": ["name", "url"],
+      "additionalProperties": true,
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": "string",
+          "minLength": 1
+        },
+        "release_date": {
+          "type": "string"
+        },
+        "retrieved_at": {
+          "type": "string"
+        }
+      }
+    },
+    "collected_at": {
+      "type": "string",
+      "minLength": 1
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

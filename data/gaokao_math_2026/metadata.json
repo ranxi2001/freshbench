@@ -1,0 +1,24 @@
+{
+  "created_at": "2026-06-12",
+  "dataset": "FreshBench-GaokaoMath-2026",
+  "description": "Publicly released 2026 Gaokao mathematics questions organized as a time-stamped benchmark for LLM and agent evaluation.",
+  "exam": "Gaokao",
+  "language": "zh-CN",
+  "license_note": "Dataset metadata and original annotations are intended for CC BY 4.0 reuse where applicable. Original exam materials remain subject to their original rightsholders and source terms.",
+  "maintainers": [
+    "FreshBench Contributors"
+  ],
+  "num_problems": 19,
+  "num_solutions": 19,
+  "source_files": [
+    "local:agentcube/benchmark-data/2026-gaokao-math-questions.md",
+    "local:agentcube/benchmark-data/2026-gaokao-math.md"
+  ],
+  "source_policy": "Only include questions and solutions after public release from verifiable public sources.",
+  "status": "draft_unverified",
+  "subject": "Mathematics",
+  "updated_at": "2026-06-12T02:15:53+00:00",
+  "verification_status": "needs_public_source_verification",
+  "version": "0.1.0",
+  "year": 2026
+}

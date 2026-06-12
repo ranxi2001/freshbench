@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use FreshBench, please cite it using this metadata."
+title: "FreshBench: A Time-Stamped Benchmark for Newly Released Tasks"
+type: dataset
+authors:
+  - name: "FreshBench Contributors"
+year: 2026
+repository-code: "https://github.com/<org>/freshbench"
+license: "MIT"
+keywords:
+  - benchmark
+  - llm
+  - agents
+  - mathematical reasoning
+  - gaokao
+  - time-stamped evaluation
+abstract: "FreshBench is a time-stamped benchmark for evaluating agents and LLMs on newly released, previously unseen tasks."
