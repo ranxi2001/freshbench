@@ -24,12 +24,12 @@ D. $x=-2,\ y=-3$
 
 ### 3.
 
-已知集合 $A=\left\{\sin\frac{7\pi}{6},\ \cos\frac{5\pi}{3},\ \tan\frac{5\pi}{4}\right\}$，$B=\left\{-\frac{\sqrt3}{2},\ -\frac12,\ 1\right\}$，则 $A\cap B=$（ ）
+已知集合 $A=\{\sin\frac{7\pi}{6},\ \cos\frac{5\pi}{3},\ \tan\frac{5\pi}{4}\}$，$B=\{-\frac{\sqrt3}{2},\ -\frac12,\ 1\}$，则 $A\cap B=$（ ）
 
-A. $\left\{-\dfrac{\sqrt3}{2},-\dfrac12\right\}$  
-B. $\left\{-\dfrac{\sqrt3}{2},1\right\}$  
-C. $\left\{-\dfrac12,1\right\}$  
-D. $\left\{-\dfrac{\sqrt3}{2},-\dfrac12,1\right\}$
+A. $\{-\dfrac{\sqrt3}{2},-\dfrac12\}$<br>
+B. $\{-\dfrac{\sqrt3}{2},1\}$<br>
+C. $\{-\dfrac12,1\}$<br>
+D. $\{-\dfrac{\sqrt3}{2},-\dfrac12,1\}$
 
 ### 4.
 

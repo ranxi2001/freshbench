@@ -61,17 +61,17 @@ D. $x=-2,\ y=-3$
 已知集合
 
 $$
-A=\left\{\sin\frac{7\pi}{6},\ \cos\frac{5\pi}{3},\ \tan\frac{5\pi}{4}\right\},
+A=\{\sin\frac{7\pi}{6},\ \cos\frac{5\pi}{3},\ \tan\frac{5\pi}{4}\},
 \quad
-B=\left\{-\frac{\sqrt3}{2},\ -\frac12,\ 1\right\},
+B=\{-\frac{\sqrt3}{2},\ -\frac12,\ 1\},
 $$
 
 则 $A\cap B=$（ ）
 
-A. $\left\{-\dfrac{\sqrt3}{2},-\dfrac12\right\}$  
-B. $\left\{-\dfrac{\sqrt3}{2},1\right\}$  
-C. $\left\{-\dfrac12,1\right\}$  
-D. $\left\{-\dfrac{\sqrt3}{2},-\dfrac12,1\right\}$
+A. $\{-\dfrac{\sqrt3}{2},-\dfrac12\}$<br>
+B. $\{-\dfrac{\sqrt3}{2},1\}$<br>
+C. $\{-\dfrac12,1\}$<br>
+D. $\{-\dfrac{\sqrt3}{2},-\dfrac12,1\}$
 
 **答案：C**
 
@@ -83,10 +83,10 @@ $$
 \tan\frac{5\pi}{4}=1.
 $$
 
-所以 $A=\left\{-\dfrac12,\dfrac12,1\right\}$，故
+所以 $A=\{-\dfrac12,\dfrac12,1\}$，故
 
 $$
-A\cap B=\left\{-\frac12,1\right\}.
+A\cap B=\{-\frac12,1\}.
 $$
 
 ### 4.
@@ -454,7 +454,7 @@ $$
 
 如图，在直三棱柱 $ABC-A_1B_1C_1$ 中，$\angle ACB=90^\circ$，$AC=BC$，$D,E$ 分别为 $AB,AC_1$ 的中点。
 
-![第15题图](./answer-06.png)
+![第15题图](./2026-gaokao-math-q15-figure.png)
 
 1. 证明：$DE\parallel$ 平面 $BCC_1B_1$；
 2. 设 $CC_1=2$，直线 $DE$ 与平面 $ACC_1A_1$ 所成的角为 $45^\circ$，求直线 $DE$ 到平面 $BCC_1B_1$ 的距离。
